@@ -1,0 +1,49 @@
+{
+  "entities": {
+    "User": {
+      "title": "User Profile",
+      "description": "Information about the application user.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "description": "Unique user ID from Firebase Auth." },
+        "displayName": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "photoURL": { "type": "string" },
+        "role": { "type": "string", "enum": ["user", "admin"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "role"]
+    },
+    "Detection": {
+      "title": "Detection History Item",
+      "description": "A record of an object detected by the system.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "description": "ID of the user who made the detection." },
+        "objectClass": { "type": "string" },
+        "confidence": { "type": "number" },
+        "timestamp": { "type": "string", "format": "date-time" },
+        "details": {
+          "type": "object",
+          "properties": {
+            "category": { "type": "string" },
+            "lifespan": { "type": "string" },
+            "length": { "type": "string" },
+            "width": { "type": "string" }
+          }
+        }
+      },
+      "required": ["uid", "objectClass", "timestamp"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "User profile documents."
+    },
+    "/detections/{detectionId}": {
+      "schema": "Detection",
+      "description": "Global list of detections."
+    }
+  }
+}

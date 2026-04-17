@@ -1,0 +1,30 @@
+{
+  "common": {
+    "title": "ভিশন এআই ডিটেকশন",
+    "toggleLanguage": "English",
+    "dashboard": "ড্যাশবোর্ড",
+    "history": "ইতিহাস",
+    "settings": "সেটিংস",
+    "webcam": "ওয়েবক্যাম",
+    "upload": "আপলোড",
+    "startCamera": "ক্যামেরা শুরু করুন",
+    "stopCamera": "ক্যামেরা বন্ধ করুন",
+    "detecting": "সনাক্ত করা হচ্ছে...",
+    "noObjects": "কোন বস্তু সনাক্ত করা যায়নি",
+    "confidence": "নিশ্চয়তা",
+    "details": "বিস্তারিত",
+    "object": "বস্তু",
+    "category": "বিভাগ",
+    "lifespan": "আয়ুষ্কাল",
+    "dimensions": "আনুমানিক পরিমাপ",
+    "description": "বর্ণনা"
+  },
+  "categories": {
+    "person": "ব্যক্তি",
+    "vehicle": "যানবাহন",
+    "animal": "প্রাণী",
+    "furniture": "আসবাবপত্র",
+    "electronic": "ইলেকট্রনিক",
+    "food": "খাবার"
+  }
+}

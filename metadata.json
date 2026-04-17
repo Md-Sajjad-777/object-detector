@@ -1,0 +1,12 @@
+{
+  "name": "VisionAI Bilingual Object Detection",
+  "description": "Real-time AI object detection system with bilingual support (EN/BN), detailed object information, and history tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "ai_object_detection",
+    "bilingual_ui",
+    "real_time_webcam"
+  ]
+}

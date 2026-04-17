@@ -1,0 +1,30 @@
+{
+  "common": {
+    "title": "VisionAI Detection",
+    "toggleLanguage": "বাংলা",
+    "dashboard": "Dashboard",
+    "history": "History",
+    "settings": "Settings",
+    "webcam": "Webcam",
+    "upload": "Upload",
+    "startCamera": "Start Camera",
+    "stopCamera": "Stop Camera",
+    "detecting": "Detecting...",
+    "noObjects": "No objects detected",
+    "confidence": "Confidence",
+    "details": "Details",
+    "object": "Object",
+    "category": "Category",
+    "lifespan": "Lifespan",
+    "dimensions": "Approx. Dimensions",
+    "description": "Description"
+  },
+  "categories": {
+    "person": "Person",
+    "vehicle": "Vehicle",
+    "animal": "Animal",
+    "furniture": "Furniture",
+    "electronic": "Electronic",
+    "food": "Food"
+  }
+}
